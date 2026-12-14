@@ -3,6 +3,7 @@ name: Run Cypress tests
 on:
   push:
     branches: [main]
+  pull_request: 
 
 jobs:
   test:
